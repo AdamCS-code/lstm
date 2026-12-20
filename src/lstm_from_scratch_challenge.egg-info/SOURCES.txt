@@ -1,0 +1,16 @@
+README.md
+pyproject.toml
+src/lstm/__init__.py
+src/lstm/activations.py
+src/lstm/cell.py
+src/lstm/model.py
+src/lstm_from_scratch_challenge.egg-info/PKG-INFO
+src/lstm_from_scratch_challenge.egg-info/SOURCES.txt
+src/lstm_from_scratch_challenge.egg-info/dependency_links.txt
+src/lstm_from_scratch_challenge.egg-info/requires.txt
+src/lstm_from_scratch_challenge.egg-info/top_level.txt
+tests/test_activations.py
+tests/test_cell.py
+tests/test_gradients.py
+tests/test_learning.py
+tests/test_model.py
